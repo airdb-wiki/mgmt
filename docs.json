@@ -1,0 +1,206 @@
+{
+  "title": "Airdb® - Team Management",
+  "description": "Airdb 团队管理手册，涵盖社区协作、岗位职责、目标管理、周会复盘和开源贡献。",
+  "base": "/mgmt/",
+  "github": "https://github.com/airdb-wiki/mgmt",
+  "lang": "zh-CN",
+  "localeLabel": "简体中文",
+  "docsDir": "docs",
+  "sidebar": [
+    {
+      "label": "团队管理总览",
+      "link": "/"
+    },
+    {
+      "label": "团队与文化",
+      "items": [
+        {
+          "label": "组织理念与行为边界",
+          "slug": "team"
+        },
+        {
+          "label": "团队文化",
+          "slug": "team/culture"
+        },
+        {
+          "label": "持续改进",
+          "slug": "culture/change_is_always_better"
+        },
+        {
+          "label": "加入我们",
+          "slug": "team/join_us"
+        },
+        {
+          "label": "特别兴趣组（SIG）",
+          "slug": "team/sig"
+        },
+        {
+          "label": "志愿团队的协作设想",
+          "slug": "team/idea"
+        }
+      ]
+    },
+    {
+      "label": "日常协作",
+      "items": [
+        {
+          "label": "分工、沟通和记录",
+          "slug": "team/rules"
+        },
+        {
+          "label": "工作效率与信息交接",
+          "slug": "efficiency"
+        },
+        {
+          "label": "项目提案与交接模板",
+          "slug": "team/standards"
+        },
+        {
+          "label": "如何开好一次会",
+          "slug": "team/meeting"
+        },
+        {
+          "label": "周会安排与例行维护",
+          "slug": "weekly"
+        },
+        {
+          "label": "周会决议与跟进模板",
+          "slug": "weekly/idea"
+        },
+        {
+          "label": "反馈机制",
+          "slug": "team/feedback"
+        },
+        {
+          "label": "成员培养与分级授权",
+          "slug": "team/team_mgmt"
+        }
+      ]
+    },
+    {
+      "label": "岗位与职责",
+      "items": [
+        {
+          "label": "岗位分工与协作",
+          "slug": "roles"
+        },
+        {
+          "label": "后端开发",
+          "slug": "roles/dev_be"
+        },
+        {
+          "label": "前端开发",
+          "slug": "roles/dev_fe"
+        },
+        {
+          "label": "数据开发",
+          "slug": "roles/dev_data"
+        },
+        {
+          "label": "安全开发",
+          "slug": "roles/dev_sec"
+        },
+        {
+          "label": "策略开发",
+          "slug": "roles/dev_strategy"
+        },
+        {
+          "label": "站点可靠性工程（SRE）",
+          "slug": "roles/sre"
+        }
+      ]
+    },
+    {
+      "label": "目标与复盘",
+      "items": [
+        {
+          "label": "团队为什么引入 OKR",
+          "slug": "ways/okr"
+        },
+        {
+          "label": "实战：把新人上手目标拆成可验证的结果",
+          "slug": "ways/okr/practice"
+        },
+        {
+          "label": "SMART 与 SWOT",
+          "slug": "ways/okr/method"
+        },
+        {
+          "label": "家庭与个人 OKR 示例",
+          "slug": "ways/okr/growth"
+        },
+        {
+          "label": "OKR 之剑 · 阅读清单",
+          "slug": "ways/swordman"
+        },
+        {
+          "label": "GRAD 与 OKR（英文阅读）",
+          "slug": "ways/grad"
+        }
+      ]
+    },
+    {
+      "label": "工作方法与成长",
+      "items": [
+        {
+          "label": "管理学习与延伸阅读",
+          "slug": "ways"
+        },
+        {
+          "label": "六种工作方法",
+          "slug": "team/working_method"
+        },
+        {
+          "label": "高效沟通",
+          "slug": "ways/efficient-communication"
+        },
+        {
+          "label": "一线管理者能力",
+          "slug": "ways/m1-ability"
+        },
+        {
+          "label": "时间管理",
+          "slug": "ways/time-management"
+        },
+        {
+          "label": "四种学习方法",
+          "slug": "ways/4-ways-to-learn"
+        }
+      ]
+    },
+    {
+      "label": "开源贡献与赞助",
+      "items": [
+        {
+          "label": "个人参与的开源项目",
+          "slug": "team/contribution/personal_project"
+        },
+        {
+          "label": "团队参与的开源项目",
+          "slug": "team/contribution/team_project"
+        },
+        {
+          "label": "个人赞助与历史记录",
+          "slug": "team/sponsors/individual"
+        },
+        {
+          "label": "团队赞助",
+          "slug": "team/sponsors/team"
+        }
+      ]
+    },
+    {
+      "label": "历史归档",
+      "items": [
+        {
+          "label": "2022 年目标归档",
+          "slug": "weekly/okr_2022"
+        },
+        {
+          "label": "2023 年目标归档",
+          "slug": "weekly/okr_2023"
+        }
+      ]
+    }
+  ]
+}

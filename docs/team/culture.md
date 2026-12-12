@@ -11,6 +11,8 @@
 
 Agree to Disagree
 
+[持续改进](../culture/change_is_always_better.md)介绍了如何把沟通中的分歧转化为一次小范围试验。
+
 ### DEI 实践
 
 有意实践DEI的组织，可以实行几项步骤：

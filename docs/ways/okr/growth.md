@@ -1,6 +1,4 @@
----
-title: OKR
----
+# 家庭与个人 OKR 示例
 
 通过对 [OKR](https://felipecastro.com/en/okr/what-is-okr/) 的学习和理解，应用到工作和生活，以此提升自我能力，提升家庭幸福感。
 
@@ -113,4 +111,4 @@ title: OKR
 
 tips: 对于不同个体，实践时需要考虑不同的处境，问题的优先级，定制自己的具体实践。 别人的问题，可能也是你的问题，但不一定是你的主要问题。
 
-![](/images/growth.png)
+![个人成长方法示意图](../../assets/growth.png)

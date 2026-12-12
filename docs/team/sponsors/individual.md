@@ -1,4 +1,4 @@
-# Individual Sponsors
+# 个人赞助与历史记录
 
 ## 官方捐赠方式
 

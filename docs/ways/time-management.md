@@ -1,7 +1,3 @@
----
-title: 时间管理
----
-
 # 时间管理
 
 如何一天完成4个人的工作量?
@@ -13,4 +9,4 @@ title: 时间管理
 - 19:00 - 21:00 是大脑的第二个黄金时间, 适合再做一些自我投资。
 - 21:00 以后为了不失眠，还是尽早放松吧。
 
-![time-management](/images/time-management.jpg)
+![时间安排示意图](../assets/time-management.jpg)

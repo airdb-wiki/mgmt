@@ -1,4 +1,4 @@
-Google enables GRAD, is it about to give up OKR?
+# Google enables GRAD, is it about to give up OKR?
 
 [Origin News](https://inf.news/en/tech/a890ecb8be15cda0255ea5dad4e68427.html)
 
@@ -19,6 +19,7 @@ Now that Google is going to abandon OKRs, isn't it that the ancestors are going 
 Let's start with the conclusion, “Google uses GRAD to innovate the performance appraisal system” is true, and “abandoning the use of OKRs” is a misunderstanding.
 
 ## Half of employees are dissatisfied, promoting Google's performance appraisal optimization
+
 Throughout the news, 47% of Google employees believe that performance reviews are too cumbersome and a waste of time. This is tied with "lack of competitive pay" as the two biggest areas of dissatisfaction with the company in Google's annual employee survey.
 
 In order to prevent the loss of talents, Google, which does not consider the salary increase of all employees, chose to optimize the performance appraisal system, that is, enable GRAD to improve employee satisfaction.
@@ -47,11 +48,12 @@ It is not difficult to see that, whether it is from the perspective of employees
 But what does all this have to do with OKRs?
 
 ## OKR is only for goal management, not for performance appraisal
+
 Equating "Google's new GRAD system for performance appraisal optimization" and "Google abandoning the OKR system" is completely wrong - OKR is not a performance appraisal system.
 
 **In those companies that apply OKR, OKR is only a target management system, and 360 EIA is a performance appraisal tool.**
 
-## The former is called Objectives and Key Results, that is, goals and key results. It is a target management system that guides the company, team and individual in the direction of progress.
+The former is called Objectives and Key Results, that is, goals and key results. It is a target management system that guides the company, team and individual in the direction of progress
 
 "KR" is the key result that needs to be accomplished in order to achieve "O" and needs to comply with the SMART principle, that is, specific, measurable, achievable, relevant and time-bound. For example, "increase 100% profit margin".
 
@@ -67,7 +69,7 @@ A Google employee said, "The basis of the company's assessment is not how many O
 
 For example, an L5-level employee's OKRs are all L4-level jobs, and his perfect OKR performance does not mean excellent performance, nor does it mean that he is qualified for promotion to L6 positions.
 
-** Another former employee of Byte also told me that the 360 EIA and OKRs in his department are not linked at all. ** In R&D, sales and other departments, performance appraisal does not look at how many OKRs have been completed, but on actual output, including quantitative data such as product DAU, revenue, and work to promote the implementation of an important project. Unquantifiable output, etc. .
+**Another former employee of Byte also told me that the 360 EIA and OKRs in his department are not linked at all.** In R&D, sales and other departments, performance appraisal does not look at how many OKRs have been completed, but on actual output, including quantitative data such as product DAU, revenue, and work to promote the implementation of an important project. Unquantifiable output, etc. .
 
 Therefore, regardless of the theoretical scope of human resource management or the actual application scenarios of enterprises, OKR and performance management are not the same thing.
 
@@ -81,8 +83,6 @@ The new system GRAD launched by Google is not only unrelated to OKR, nor does it
 
 This "3" is the point. First, the reduction of performance ratings from two to one per year theoretically directly halved the workload for employees and management to deal with performance appraisals.
 
-
-
 At the same time, the decision-making power of promotion was returned to the promotion committee composed of senior management, and a new evaluation system was established to facilitate the management to score. and "insufficient influence", making it clear that most Googlers are in the middle of "significant influence".
 
 These two things simplifies performance reviews for employees and managers who no longer need to fill out lengthy forms to justify their or each other's work.
@@ -90,5 +90,3 @@ These two things simplifies performance reviews for employees and managers who n
 And all of this is to simplify the performance appraisal system and optimize the content items of the 360 EIA, so that employees can focus more on actual work.
 
 So if it is necessary to say what is the relationship between Google's GRAD and OKR, it should also be "Google enables GRAD optimization to simplify performance appraisal and allow employees to focus more on completing OKRs".
-
-
