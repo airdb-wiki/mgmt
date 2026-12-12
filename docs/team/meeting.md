@@ -1,25 +1,33 @@
-# 有效会议 · Effective Meetings
+---
+description: "从会前确定要做的决定，到安排四十分钟的远程讨论和会后确认行动，给无法参会的同伴留出反馈机会。"
+---
 
-Why Most Meetings Fail Before They Even Begin
-[here](https://www.forbes.com/sites/soulaimagourani/2021/05/06/why-most-meetings-fail-before-they-even-begin/?sh=3b981b8b1096)
+# 如何开好一次会
 
-67% of workers say spending too much time in meetings distracts them from doing their job
-[here](https://www.cnbc.com/2019/11/17/67percent-of-workers-say-spending-too-much-time-in-meetings-distracts-them.html)
+先写下会后需要做出的决定。若只有进展同步，先用[交接记录](standards.md)分享。若两个方案的取舍依赖不同成员的承诺，短会更适合把这些约束摆在一起讨论。
 
-pre
-Only Hold Necessary Meetings
+## 会前
 
-Define Objectives and Agenda for the Meeting
+发起人列出需要做决定的人、待选方案、证据和限制。可提前一天发送材料，标明时间与时区，给无法出席的成员留出书面反馈机会。涉及敏感信息时，先确认可见范围和是否允许记录。
 
-Send Out Meeting Materials 24 Hours Beforehand
+## 会中
 
-In-progress
+以下是一次 40 分钟远程周会的示例。项目会和一对一沟通的时长与记录分工见[团队约定](rules.md)。
 
-Be Engaged During the Meeting
-Define Clear Next Steps at the End of the Meeting
+| 时间 | 主持人做什么 | 留下什么 |
+| --- | --- | --- |
+| 0–5 分钟 | 回看上次未关闭的行动 | 已验证结果或阻碍 |
+| 5–15 分钟 | 确认本次要解决的问题和证据 | 一句共同认可的问题描述 |
+| 15–30 分钟 | 比较备选方案，主动询问不同意见 | 取舍、依赖和未决问题 |
+| 30–40 分钟 | 请接手人复述行动与完成条件 | 负责人、时间和验证方式 |
 
-General
-Take Note of Time Zone Differences
-Start on Time
-Use Common Language
-Virtual Meeting
+线上会议共享一份可访问的记录。发言时解释缩写，关键决定也写进文字区。网络不稳定的成员可以用文字参与。若关键决策人缺席，写清待确认项，不替其表态。
+
+## 会后
+
+记录者发出[决议清单](../weekly/idea.md)，给缺席成员保留补充意见的入口。若用 AI 整理纪要，先确认材料可用于该工具，再由真人核对姓名、数字、承诺和不同意见。涉及个人反馈的内容不要自动同步到公开记录。
+
+## 原笔记延伸阅读
+
+- [Forbes：会议为何在开始前就已偏离目标](https://www.forbes.com/sites/soulaimagourani/2021/05/06/why-most-meetings-fail-before-they-even-begin/?sh=3b981b8b1096)
+- [CNBC：过多会议对日常工作的影响](https://www.cnbc.com/2019/11/17/67percent-of-workers-say-spending-too-much-time-in-meetings-distracts-them.html)

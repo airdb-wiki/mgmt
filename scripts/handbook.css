@@ -1,0 +1,22 @@
+/* Let the full handbook name fit next to search and the mobile menu. */
+.site-title span {
+	white-space: normal;
+	text-wrap: balance;
+	line-height: 1.15;
+}
+
+@media (max-width: 50rem) {
+	.site-title {
+		font-size: clamp(0.875rem, 3.8vw, 1.0625rem);
+	}
+
+	.sl-markdown-content details > summary {
+		display: flex;
+		align-items: center;
+		min-height: 2.75rem;
+	}
+
+	.sl-markdown-content details + details {
+		margin-top: 0.375rem;
+	}
+}

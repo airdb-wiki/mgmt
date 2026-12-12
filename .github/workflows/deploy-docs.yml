@@ -1,15 +1,64 @@
 name: Deploy Docs
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('docs-pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: false
 
 jobs:
-  docs:
-    uses: airdb-wiki/airdb-wiki.github.io/.github/workflows/build-subsite.yml@main
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: mgmt
+          persist-credentials: false
+      - name: Check out shared Markdown tools and branding
+        uses: actions/checkout@v7
+        with:
+          repository: airdb-wiki/airdb-wiki.github.io
+          ref: main
+          path: engine
+          persist-credentials: false
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12.26.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 'lts/*'
+          cache: pnpm
+          cache-dependency-path: engine/pnpm-lock.yaml
+      - name: Install shared dependencies
+        working-directory: engine
+        run: pnpm install --frozen-lockfile
+      - name: Build and verify both handbook languages
+        working-directory: mgmt
+        run: node scripts/build-docs.mjs ../engine
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
+        with:
+          path: mgmt/dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy handbook
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,204 +1,739 @@
 {
-  "title": "Airdb® - Team Management",
-  "description": "Airdb 团队管理手册，涵盖社区协作、岗位职责、目标管理、周会复盘和开源贡献。",
+  "title": "Airdb® - AI Native Management",
+  "description": "Airdb AI 原生团队管理手册，帮助新同学了解团队、结识伙伴、参与第一次开源协作。内容涵盖远程互助、跨文化沟通、项目管理和人与 Agent 的分工。",
   "base": "/mgmt/",
   "github": "https://github.com/airdb-wiki/mgmt",
-  "lang": "zh-CN",
-  "localeLabel": "简体中文",
   "docsDir": "docs",
+  "locales": {
+    "root": {
+      "lang": "zh-CN",
+      "label": "简体中文"
+    },
+    "en": {
+      "lang": "en",
+      "label": "English"
+    }
+  },
+  "rootLocalePath": "zh-cn",
   "sidebar": [
     {
-      "label": "团队管理总览",
-      "link": "/"
+      "label": "管理手册总览",
+      "link": "/",
+      "translations": {
+        "en": "Handbook overview"
+      }
     },
     {
-      "label": "团队与文化",
+      "label": "新同学入门",
+      "translations": {
+        "en": "New contributors"
+      },
+      "collapsed": false,
       "items": [
         {
-          "label": "组织理念与行为边界",
-          "slug": "team"
+          "label": "欢迎来到 Airdb",
+          "slug": "people/welcome",
+          "translations": {
+            "en": "Welcome to Airdb"
+          }
         },
         {
-          "label": "团队文化",
-          "slug": "team/culture"
-        },
-        {
-          "label": "持续改进",
-          "slug": "culture/change_is_always_better"
+          "label": "我们是谁",
+          "slug": "team",
+          "translations": {
+            "en": "Who we are"
+          }
         },
         {
           "label": "加入我们",
-          "slug": "team/join_us"
+          "slug": "team/join_us",
+          "translations": {
+            "en": "Join us"
+          }
         },
         {
-          "label": "特别兴趣组（SIG）",
-          "slug": "team/sig"
+          "label": "认识你的伙伴（Buddy）",
+          "slug": "people/buddy",
+          "translations": {
+            "en": "Meet your buddy"
+          }
         },
         {
-          "label": "志愿团队的协作设想",
-          "slug": "team/idea"
+          "label": "第一次参与项目",
+          "slug": "team/first_contribution",
+          "translations": {
+            "en": "Your first contribution"
+          }
+        },
+        {
+          "label": "第一天、第一周、第一个月",
+          "slug": "people/first_month",
+          "translations": {
+            "en": "Your first month"
+          }
         }
       ]
     },
     {
-      "label": "日常协作",
+      "label": "团队文化与价值观",
+      "translations": {
+        "en": "Culture and values"
+      },
+      "collapsed": true,
       "items": [
         {
-          "label": "分工、沟通和记录",
-          "slug": "team/rules"
+          "label": "团队文化",
+          "slug": "team/culture",
+          "translations": {
+            "en": "Team culture"
+          }
+        },
+        {
+          "label": "团队如何运转",
+          "slug": "team/how_we_work",
+          "translations": {
+            "en": "How the team works"
+          }
+        },
+        {
+          "label": "有压力一起扛",
+          "slug": "collaboration/pressure",
+          "translations": {
+            "en": "Sharing the load"
+          }
+        },
+        {
+          "label": "心理安全与坦诚求助",
+          "slug": "collaboration/safety",
+          "translations": {
+            "en": "Psychological safety"
+          }
+        },
+        {
+          "label": "持续改进",
+          "slug": "culture/change_is_always_better",
+          "translations": {
+            "en": "Continuous improvement"
+          }
+        }
+      ]
+    },
+    {
+      "label": "全球化与多元文化",
+      "translations": {
+        "en": "Global collaboration and inclusion"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "让每位同伴都有发言机会",
+          "slug": "team/inclusion",
+          "translations": {
+            "en": "Making room for every voice"
+          }
+        },
+        {
+          "label": "跨文化沟通与协作",
+          "slug": "collaboration/cultures",
+          "translations": {
+            "en": "Working across cultures"
+          }
+        },
+        {
+          "label": "跨时区异步协作",
+          "slug": "management/global",
+          "translations": {
+            "en": "Working across time zones"
+          }
+        },
+        {
+          "label": "个人时间、信仰与边界",
+          "slug": "collaboration/boundaries",
+          "translations": {
+            "en": "Personal boundaries"
+          }
+        }
+      ]
+    },
+    {
+      "label": "远程工作与团队信任",
+      "translations": {
+        "en": "Remote work and trust"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "远程协作中，怎样彼此依靠",
+          "slug": "team/remote",
+          "translations": {
+            "en": "Supporting each other remotely"
+          }
+        },
+        {
+          "label": "建立信任与修复失约",
+          "slug": "collaboration/trust",
+          "translations": {
+            "en": "Building and repairing trust"
+          }
+        },
+        {
+          "label": "异步优先，什么时候开会",
+          "slug": "collaboration/async",
+          "translations": {
+            "en": "When to work asynchronously"
+          }
         },
         {
           "label": "工作效率与信息交接",
-          "slug": "efficiency"
-        },
-        {
-          "label": "项目提案与交接模板",
-          "slug": "team/standards"
-        },
-        {
-          "label": "如何开好一次会",
-          "slug": "team/meeting"
-        },
-        {
-          "label": "周会安排与例行维护",
-          "slug": "weekly"
-        },
-        {
-          "label": "周会决议与跟进模板",
-          "slug": "weekly/idea"
-        },
-        {
-          "label": "反馈机制",
-          "slug": "team/feedback"
-        },
-        {
-          "label": "成员培养与分级授权",
-          "slug": "team/team_mgmt"
+          "slug": "efficiency",
+          "translations": {
+            "en": "Clear handoffs"
+          }
         }
       ]
     },
     {
-      "label": "岗位与职责",
+      "label": "组织架构与成员角色",
+      "translations": {
+        "en": "Team structure and roles"
+      },
+      "collapsed": true,
       "items": [
         {
+          "label": "谁负责什么",
+          "slug": "people/organization",
+          "translations": {
+            "en": "Who is responsible for what"
+          }
+        },
+        {
+          "label": "特别兴趣组（SIG）",
+          "slug": "team/sig",
+          "translations": {
+            "en": "Special interest groups (SIGs)"
+          }
+        },
+        {
           "label": "岗位分工与协作",
-          "slug": "roles"
+          "slug": "roles",
+          "translations": {
+            "en": "How the roles fit together"
+          }
         },
         {
           "label": "后端开发",
-          "slug": "roles/dev_be"
+          "slug": "roles/dev_be",
+          "translations": {
+            "en": "Backend development"
+          }
         },
         {
           "label": "前端开发",
-          "slug": "roles/dev_fe"
+          "slug": "roles/dev_fe",
+          "translations": {
+            "en": "Frontend development"
+          }
         },
         {
           "label": "数据开发",
-          "slug": "roles/dev_data"
+          "slug": "roles/dev_data",
+          "translations": {
+            "en": "Data engineering"
+          }
         },
         {
           "label": "安全开发",
-          "slug": "roles/dev_sec"
+          "slug": "roles/dev_sec",
+          "translations": {
+            "en": "Security engineering"
+          }
         },
         {
           "label": "策略开发",
-          "slug": "roles/dev_strategy"
+          "slug": "roles/dev_strategy",
+          "translations": {
+            "en": "Business rules"
+          }
         },
         {
           "label": "站点可靠性工程（SRE）",
-          "slug": "roles/sre"
+          "slug": "roles/sre",
+          "translations": {
+            "en": "Site reliability engineering"
+          }
         }
       ]
     },
     {
-      "label": "目标与复盘",
+      "label": "日常工作与协作",
+      "translations": {
+        "en": "Working together"
+      },
+      "collapsed": true,
       "items": [
         {
-          "label": "团队为什么引入 OKR",
-          "slug": "ways/okr"
+          "label": "到哪里找人",
+          "slug": "team/contact",
+          "translations": {
+            "en": "Where to find help"
+          }
         },
         {
-          "label": "实战：把新人上手目标拆成可验证的结果",
-          "slug": "ways/okr/practice"
+          "label": "分工、沟通和记录",
+          "slug": "team/rules",
+          "translations": {
+            "en": "Roles, communication, and records"
+          }
         },
         {
-          "label": "SMART 与 SWOT",
-          "slug": "ways/okr/method"
+          "label": "如何开好一次会",
+          "slug": "team/meeting",
+          "translations": {
+            "en": "How to run a meeting"
+          }
         },
         {
-          "label": "家庭与个人 OKR 示例",
-          "slug": "ways/okr/growth"
+          "label": "周会安排与例行维护",
+          "slug": "weekly",
+          "translations": {
+            "en": "Weekly meetings and maintenance"
+          }
         },
         {
-          "label": "OKR 之剑 · 阅读清单",
-          "slug": "ways/swordman"
-        },
-        {
-          "label": "GRAD 与 OKR（英文阅读）",
-          "slug": "ways/grad"
-        }
-      ]
-    },
-    {
-      "label": "工作方法与成长",
-      "items": [
-        {
-          "label": "管理学习与延伸阅读",
-          "slug": "ways"
-        },
-        {
-          "label": "六种工作方法",
-          "slug": "team/working_method"
+          "label": "反馈机制",
+          "slug": "team/feedback",
+          "translations": {
+            "en": "Giving and following up on feedback"
+          }
         },
         {
           "label": "高效沟通",
-          "slug": "ways/efficient-communication"
-        },
-        {
-          "label": "一线管理者能力",
-          "slug": "ways/m1-ability"
-        },
-        {
-          "label": "时间管理",
-          "slug": "ways/time-management"
-        },
-        {
-          "label": "四种学习方法",
-          "slug": "ways/4-ways-to-learn"
+          "slug": "ways/efficient-communication",
+          "translations": {
+            "en": "Effective communication"
+          }
         }
       ]
     },
     {
-      "label": "开源贡献与赞助",
+      "label": "项目管理与决策",
+      "translations": {
+        "en": "Projects and decisions"
+      },
+      "collapsed": true,
       "items": [
         {
+          "label": "战略与季度取舍",
+          "slug": "management/strategy",
+          "translations": {
+            "en": "Quarterly priorities"
+          }
+        },
+        {
+          "label": "项目立项到复盘",
+          "slug": "management/projects",
+          "translations": {
+            "en": "From proposal to review"
+          }
+        },
+        {
+          "label": "谁来决定，怎样保留不同意见",
+          "slug": "management/decisions",
+          "translations": {
+            "en": "How we make decisions"
+          }
+        },
+        {
+          "label": "工程管理与技术决策",
+          "slug": "management/engineering",
+          "translations": {
+            "en": "Engineering decisions"
+          }
+        },
+        {
+          "label": "知识维护与过期处理",
+          "slug": "management/knowledge",
+          "translations": {
+            "en": "Keeping documentation current"
+          }
+        },
+        {
+          "label": "六种工作方法",
+          "slug": "team/working_method",
+          "translations": {
+            "en": "Six ways to approach a task"
+          }
+        }
+      ]
+    },
+    {
+      "label": "人才培养与成长",
+      "translations": {
+        "en": "Mentoring and growth"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "从第一次贡献到带领团队",
+          "slug": "people/growth",
+          "translations": {
+            "en": "From first contribution to leading"
+          }
+        },
+        {
+          "label": "招募、导师与退出交接",
+          "slug": "management/people",
+          "translations": {
+            "en": "Recruiting and mentoring"
+          }
+        },
+        {
+          "label": "成员培养与分级授权",
+          "slug": "team/team_mgmt",
+          "translations": {
+            "en": "Mentoring and delegation"
+          }
+        },
+        {
+          "label": "贡献认可与激励",
+          "slug": "people/recognition",
+          "translations": {
+            "en": "Recognizing contributions"
+          }
+        },
+        {
+          "label": "暂停、离开与回归",
+          "slug": "people/transitions",
+          "translations": {
+            "en": "Taking a break and returning"
+          }
+        },
+        {
+          "label": "一线管理者能力",
+          "slug": "ways/m1-ability",
+          "translations": {
+            "en": "Frontline management"
+          }
+        },
+        {
+          "label": "管理学习与延伸阅读",
+          "slug": "ways",
+          "translations": {
+            "en": "Management reading notes"
+          }
+        },
+        {
+          "label": "四种学习方法",
+          "slug": "ways/4-ways-to-learn",
+          "translations": {
+            "en": "Four ways to learn"
+          }
+        },
+        {
+          "label": "时间管理",
+          "slug": "ways/time-management",
+          "translations": {
+            "en": "Time management"
+          }
+        }
+      ]
+    },
+    {
+      "label": "目标管理与复盘",
+      "translations": {
+        "en": "Goals and retrospectives"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "团队为什么引入 OKR",
+          "slug": "ways/okr",
+          "translations": {
+            "en": "Why we introduced OKRs"
+          }
+        },
+        {
+          "label": "实战：把新人上手目标拆成可验证的结果",
+          "slug": "ways/okr/practice",
+          "translations": {
+            "en": "Measuring onboarding"
+          }
+        },
+        {
+          "label": "SMART 与 SWOT",
+          "slug": "ways/okr/method",
+          "translations": {
+            "en": "SMART and SWOT"
+          }
+        },
+        {
+          "label": "项目复盘与改进跟踪",
+          "slug": "management/review",
+          "translations": {
+            "en": "Project retrospectives"
+          }
+        }
+      ]
+    },
+    {
+      "label": "AI 原生组织",
+      "translations": {
+        "en": "AI-native organization"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "AI 原生团队如何设计工作",
+          "slug": "ai/operating_model",
+          "translations": {
+            "en": "Designing work with AI"
+          }
+        },
+        {
+          "label": "人与 Agent 怎么分工",
+          "slug": "ai",
+          "translations": {
+            "en": "People and AI agents"
+          }
+        },
+        {
+          "label": "Agent 岗位说明与责任人",
+          "slug": "ai/roles",
+          "translations": {
+            "en": "Roles and accountability"
+          }
+        },
+        {
+          "label": "练习与 AI 协作",
+          "slug": "ai/skills",
+          "translations": {
+            "en": "Learning to work with AI"
+          }
+        },
+        {
+          "label": "工具选择、试用与停用",
+          "slug": "ai/tools",
+          "translations": {
+            "en": "Choosing and retiring tools"
+          }
+        },
+        {
+          "label": "任务委托单与停止条件",
+          "slug": "ai/delegation",
+          "translations": {
+            "en": "Task briefs and stopping conditions"
+          }
+        },
+        {
+          "label": "权限、审批与撤销",
+          "slug": "ai/permissions",
+          "translations": {
+            "en": "Permissions and approvals"
+          }
+        },
+        {
+          "label": "成果验收与退回",
+          "slug": "ai/acceptance",
+          "translations": {
+            "en": "Reviewing agent work"
+          }
+        },
+        {
+          "label": "生成内容的质量检查",
+          "slug": "ai/quality",
+          "translations": {
+            "en": "Quality checks for AI content"
+          }
+        },
+        {
+          "label": "多 Agent 并行与交接",
+          "slug": "ai/coordination",
+          "translations": {
+            "en": "Coordinating multiple agents"
+          }
+        },
+        {
+          "label": "团队知识库与组织记忆",
+          "slug": "ai/memory",
+          "translations": {
+            "en": "Shared knowledge and memory"
+          }
+        },
+        {
+          "label": "保持独立判断与个人成长",
+          "slug": "ai/independence",
+          "translations": {
+            "en": "Keeping skills and judgment sharp"
+          }
+        },
+        {
+          "label": "AI 成本与工作效率",
+          "slug": "ai/costs",
+          "translations": {
+            "en": "Costs and productivity"
+          }
+        },
+        {
+          "label": "一人公司如何用 Agent 做一次发布",
+          "slug": "ai/opc",
+          "translations": {
+            "en": "A one-person company launch"
+          }
+        }
+      ]
+    },
+    {
+      "label": "开源社区与贡献",
+      "translations": {
+        "en": "Open source and contributions"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "公开协作与隐私",
+          "slug": "collaboration/public",
+          "translations": {
+            "en": "Working in public"
+          }
+        },
+        {
           "label": "个人参与的开源项目",
-          "slug": "team/contribution/personal_project"
+          "slug": "team/contribution/personal_project",
+          "translations": {
+            "en": "Individual contributions"
+          }
         },
         {
           "label": "团队参与的开源项目",
-          "slug": "team/contribution/team_project"
+          "slug": "team/contribution/team_project",
+          "translations": {
+            "en": "Team contributions"
+          }
         },
         {
           "label": "个人赞助与历史记录",
-          "slug": "team/sponsors/individual"
+          "slug": "team/sponsors/individual",
+          "translations": {
+            "en": "Individual sponsorship history"
+          }
         },
         {
           "label": "团队赞助",
-          "slug": "team/sponsors/team"
+          "slug": "team/sponsors/team",
+          "translations": {
+            "en": "Team sponsorship"
+          }
+        }
+      ]
+    },
+    {
+      "label": "团队制度与行为准则",
+      "translations": {
+        "en": "Conduct and team agreements"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "行为准则与求助",
+          "slug": "team/conduct",
+          "translations": {
+            "en": "Conduct and support"
+          }
+        },
+        {
+          "label": "分歧、投诉与第三方协调",
+          "slug": "collaboration/conflict",
+          "translations": {
+            "en": "Conflict and mediation"
+          }
+        }
+      ]
+    },
+    {
+      "label": "模板与工具",
+      "translations": {
+        "en": "Templates and tools"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "label": "求助、接力与致谢",
+          "slug": "templates/support",
+          "translations": {
+            "en": "Help, handoffs, and credit"
+          }
+        },
+        {
+          "label": "项目提案与交接模板",
+          "slug": "team/standards",
+          "translations": {
+            "en": "Project and handoff templates"
+          }
+        },
+        {
+          "label": "提案与决策记录",
+          "slug": "templates/decision",
+          "translations": {
+            "en": "Decision record"
+          }
+        },
+        {
+          "label": "周会决议与跟进模板",
+          "slug": "weekly/idea",
+          "translations": {
+            "en": "Decisions and follow-up"
+          }
         }
       ]
     },
     {
       "label": "历史归档",
+      "translations": {
+        "en": "Archives"
+      },
+      "collapsed": true,
       "items": [
         {
+          "label": "志愿团队的协作设想",
+          "slug": "team/idea",
+          "translations": {
+            "en": "Early volunteer team proposals"
+          }
+        },
+        {
           "label": "2022 年目标归档",
-          "slug": "weekly/okr_2022"
+          "slug": "weekly/okr_2022",
+          "translations": {
+            "en": "2022 goals archive"
+          }
         },
         {
           "label": "2023 年目标归档",
-          "slug": "weekly/okr_2023"
+          "slug": "weekly/okr_2023",
+          "translations": {
+            "en": "2023 goals archive"
+          }
+        },
+        {
+          "label": "家庭与个人 OKR 示例",
+          "slug": "ways/okr/growth",
+          "translations": {
+            "en": "Family and personal OKR examples"
+          }
+        },
+        {
+          "label": "OKR 之剑 · 阅读清单",
+          "slug": "ways/swordman",
+          "translations": {
+            "en": "The Sword of OKRs reading list"
+          }
+        },
+        {
+          "label": "GRAD 与 OKR（英文阅读）",
+          "slug": "ways/grad",
+          "translations": {
+            "en": "GRAD and OKRs"
+          }
         }
       ]
     }

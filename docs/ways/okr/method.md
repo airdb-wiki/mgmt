@@ -1,3 +1,7 @@
+---
+description: "借助 SWOT 分析开源项目的维护风险，用 SMART 写清第二位成员独立完成发布与回退演练的期限和验收方式。"
+---
+
 # SMART 与 SWOT
 
 ## SMART 原则
